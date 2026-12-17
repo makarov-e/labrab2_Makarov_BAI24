@@ -1,0 +1,19 @@
+<Window x:Class="WpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Главное окно" Height="200" Width="400">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="Сотрудники" Command="{Binding OpenEmployee}"/>
+            <MenuItem Header="Должности" Command="{Binding OpenRole}"/>
+            <MenuItem Header="Выход" Command="{Binding ExitApp}"/>
+        </Menu>
+        <TextBlock Text="Выберите пункт меню для работы с данными"
+                   HorizontalAlignment="Center"
+                   VerticalAlignment="Center"
+                   FontSize="14" Foreground="Gray"/>
+    </DockPanel>
+</Window>
